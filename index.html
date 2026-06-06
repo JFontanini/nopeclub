@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nope Club - You did not ask for this email.</title>
+<meta name="description" content="Claim your nopeclub.com address. Hand it out whenever someone requires your contact information to give you something you did not request.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Mono:wght@400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --color-text-primary: #1a1a1a;
+    --color-text-secondary: #6b6b6b;
+    --color-background-primary: #ffffff;
+    --color-background-secondary: #f5f5f3;
+    --color-border-tertiary: rgba(0,0,0,0.1);
+    --color-border-secondary: rgba(0,0,0,0.2);
+    --color-border-primary: rgba(0,0,0,0.35);
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-text-primary: #f0ede8;
+      --color-text-secondary: #9a9690;
+      --color-background-primary: #1c1b19;
+      --color-background-secondary: #252420;
+      --color-border-tertiary: rgba(255,255,255,0.1);
+      --color-border-secondary: rgba(255,255,255,0.18);
+      --color-border-primary: rgba(255,255,255,0.3);
+    }
+  }
+  body { font-family: 'Instrument Sans', sans-serif; color: var(--color-text-primary); background: var(--color-background-primary); }
+  .nc-root { max-width: 680px; margin: 0 auto; padding: 0 1rem; }
+
+  .nc-hero { text-align: center; padding: 3rem 0 2rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-stamp { width: 120px; height: 120px; display: flex; align-items: center; justify-content: center; flex-direction: column; margin: 0 auto 1.5rem; transform: rotate(-8deg); position: relative; border: 3px solid var(--color-text-primary); border-radius: 50%; }
+  .nc-stamp::before { content: ''; position: absolute; inset: 4px; border-radius: 50%; border: 1px solid var(--color-border-secondary); }
+  .nc-stamp-top { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 2px; }
+  .nc-stamp-main { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 22px; line-height: 1; color: var(--color-text-primary); }
+  .nc-stamp-sub { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-top: 2px; }
+  .nc-headline { font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 700; line-height: 1.1; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+  .nc-headline em { font-style: italic; font-weight: 400; }
+  .nc-subhead { font-size: 16px; color: var(--color-text-secondary); line-height: 1.6; max-width: 460px; margin: 0 auto 0.75rem; }
+  .nc-responsibility { font-family: 'Playfair Display', serif; font-style: italic; font-size: 14px; color: var(--color-text-secondary); margin: 0 auto; max-width: 420px; line-height: 1.5; }
+
+  .nc-honest-section { padding: 2rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-honest-box { padding: 1.25rem 1.5rem; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); background: var(--color-background-secondary); }
+  .nc-honest-section-label { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); display: block; margin: 0 0 0.875rem; }
+  .nc-honest-grid { display: grid; grid-template-columns: 1fr 1fr; }
+  .nc-honest-col { padding: 0 0.875rem 0 0; }
+  .nc-honest-col.right { padding: 0 0 0 0.875rem; border-left: 0.5px solid var(--color-border-secondary); }
+  .nc-honest-col-label { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-secondary); display: block; margin: 0 0 0.625rem; }
+  .nc-hlist { list-style: none; }
+  .nc-hlist li { font-family: 'Instrument Sans', sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: var(--color-text-primary); padding: 0.3rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); display: flex; gap: 7px; align-items: baseline; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  .nc-hlist li:last-child { border-bottom: none; }
+  .nc-hlist li::before { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 400; color: var(--color-text-secondary); flex-shrink: 0; -webkit-font-smoothing: antialiased; }
+  .nc-cant li::before { content: 'x'; }
+  .nc-can li::before { content: '+'; }
+
+  .nc-claim-block { padding: 2rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-claim-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 1rem; text-align: center; display: block; }
+  .nc-address-form { display: flex; gap: 8px; max-width: 460px; margin: 0 auto 0.75rem; flex-wrap: wrap; }
+  .nc-address-input { flex: 1; font-family: 'DM Mono', monospace; font-size: 14px; padding: 10px 14px; border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-md); background: var(--color-background-primary); color: var(--color-text-primary); outline: none; min-width: 120px; }
+  .nc-address-input:focus { border-color: var(--color-border-primary); }
+  .nc-at { font-family: 'DM Mono', monospace; font-size: 14px; padding: 10px 0; color: var(--color-text-secondary); align-self: center; flex-shrink: 0; }
+  .nc-domain { font-family: 'DM Mono', monospace; font-size: 14px; padding: 10px 14px; border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-md); background: var(--color-background-secondary); color: var(--color-text-secondary); display: flex; align-items: center; flex-shrink: 0; }
+  .nc-claim-btn { font-family: 'Instrument Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 10px 20px; border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-md); background: var(--color-background-primary); color: var(--color-text-primary); cursor: pointer; white-space: nowrap; flex-shrink: 0; }
+  .nc-claim-btn:hover { background: var(--color-background-secondary); }
+  .nc-preview { text-align: center; font-family: 'DM Mono', monospace; font-size: 15px; color: var(--color-text-secondary); min-height: 24px; }
+  .nc-preview.has-value { color: var(--color-text-primary); }
+  .nc-oath { margin: 1rem auto 0; padding: 1rem; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); max-width: 460px; background: var(--color-background-secondary); display: none; }
+  .nc-oath-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 0.5rem; display: block; }
+  .nc-oath-text { font-family: 'Playfair Display', serif; font-style: italic; font-size: 13px; line-height: 1.6; color: var(--color-text-primary); }
+
+  .nc-manifesto { padding: 2rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-manifesto-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 1.25rem; text-align: center; display: block; }
+  .nc-manifesto-cols { display: grid; grid-template-columns: 1fr 1fr; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+  .nc-col-header { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-text-secondary); padding: 0.75rem 1rem 0.5rem; border-bottom: 0.5px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+  .nc-col-header.right { border-left: 0.5px solid var(--color-border-tertiary); }
+  .nc-cell { padding: 1rem; border-bottom: 0.5px solid var(--color-border-tertiary); font-family: 'Instrument Sans', sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: var(--color-text-primary); -webkit-font-smoothing: antialiased; }
+  .nc-cell.benefit { border-left: 0.5px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+  .nc-cell.last, .nc-cell.benefit.last { border-bottom: none; }
+  .nc-cell-marker { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--color-text-secondary); display: block; margin-bottom: 4px; }
+  .nc-cell strong { font-family: 'Instrument Sans', sans-serif; font-weight: 500; font-size: 13px; display: block; margin-bottom: 4px; color: var(--color-text-primary); }
+  .nc-benefit-lead { font-family: 'Instrument Sans', sans-serif; font-weight: 500; font-size: 13px; color: var(--color-text-primary); display: block; margin-bottom: 4px; }
+
+  .nc-power-block { padding: 2rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-power-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 1.25rem; text-align: center; display: block; }
+  .nc-power-quote { font-family: 'Playfair Display', serif; font-size: 20px; font-style: italic; line-height: 1.4; text-align: center; color: var(--color-text-primary); margin: 0 auto 1.5rem; max-width: 500px; }
+  .nc-duties { display: flex; flex-direction: column; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+  .nc-duty { padding: 1rem 1.25rem; border-bottom: 0.5px solid var(--color-border-tertiary); font-family: 'Instrument Sans', sans-serif; font-size: 13px; line-height: 1.6; display: flex; gap: 1rem; align-items: flex-start; -webkit-font-smoothing: antialiased; }
+  .nc-duty:last-child { border-bottom: none; }
+  .nc-duty:nth-child(even) { background: var(--color-background-secondary); }
+  .nc-duty-icon { font-size: 16px; flex-shrink: 0; padding-top: 2px; color: var(--color-text-secondary); }
+  .nc-duty strong { font-family: 'Instrument Sans', sans-serif; font-weight: 500; font-size: 13px; display: block; margin-bottom: 3px; color: var(--color-text-primary); }
+  .nc-duty p { margin: 0; color: var(--color-text-secondary); }
+
+  .nc-members { padding: 2rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nc-members-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 1.25rem; text-align: center; display: block; }
+  .nc-stack { display: flex; flex-direction: column; gap: 8px; }
+  .nc-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 0.75rem 1rem; display: flex; align-items: baseline; gap: 1rem; justify-content: space-between; }
+  .nc-card-name { font-family: 'DM Mono', monospace; font-size: 13px; color: var(--color-text-primary); flex-shrink: 0; -webkit-font-smoothing: antialiased; }
+  .nc-card-reason { font-size: 12px; color: var(--color-text-secondary); line-height: 1.4; text-align: right; }
+
+  .nc-footer { padding: 1.5rem 0 2rem; text-align: center; }
+  .nc-footer-text { font-size: 13px; color: var(--color-text-secondary); line-height: 1.8; }
+  .nc-footer-mono { font-family: 'DM Mono', monospace; font-size: 12px; }
+  .nc-footer-creed { font-family: 'Playfair Display', serif; font-style: italic; font-size: 13px; color: var(--color-text-secondary); display: block; margin-top: 0.5rem; }
+  .nc-footer a { color: var(--color-text-secondary); text-decoration: underline; text-underline-offset: 3px; }
+</style>
+</head>
+<body>
+<div class="nc-root">
+
+  <div class="nc-hero">
+    <div class="nc-stamp">
+      <span class="nc-stamp-top">est. 2026</span>
+      <span class="nc-stamp-main">NOPE<br>CLUB</span>
+      <span class="nc-stamp-sub">member</span>
+    </div>
+    <h1 class="nc-headline">You did not ask<br>for <em>this</em> email.</h1>
+    <p class="nc-subhead">Claim your nopeclub.com address. Hand it out whenever someone requires your contact information to give you something you did not request.</p>
+    <p class="nc-responsibility">With a great nopeclub.com address comes great responsibility.</p>
+  </div>
+
+  <div class="nc-honest-section">
+    <div class="nc-honest-box">
+      <span class="nc-honest-section-label">Honest about what this is</span>
+      <div class="nc-honest-grid">
+        <div class="nc-honest-col">
+          <span class="nc-honest-col-label">We cannot</span>
+          <ul class="nc-hlist nc-cant">
+            <li>Unsubscribe you from lists you're on</li>
+            <li>Clean up the mess already in your inbox</li>
+            <li>Stop campaigns that already started</li>
+            <li>Make the internet ask permission first</li>
+            <li>Undo any of it</li>
+          </ul>
+        </div>
+        <div class="nc-honest-col right">
+          <span class="nc-honest-col-label">We can</span>
+          <ul class="nc-hlist nc-can">
+            <li>Stop new campaigns before they start</li>
+            <li>Keep your real inbox cleaner going forward</li>
+            <li>Give senders a signal with no explanation</li>
+            <li>Protect everyone who looks like you</li>
+            <li>Keep it from getting cluttereder</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nc-claim-block">
+    <span class="nc-claim-label">Claim your address</span>
+    <div class="nc-address-form">
+      <input class="nc-address-input" type="text" id="nc-name-input" placeholder="yourname" maxlength="32" autocomplete="off" spellcheck="false" />
+      <span class="nc-at">@</span>
+      <div class="nc-domain">nopeclub.com</div>
+      <button class="nc-claim-btn" onclick="handleClaim()">Claim it</button>
+    </div>
+    <p class="nc-preview" id="nc-preview">your address will appear here</p>
+    <div class="nc-oath" id="nc-oath">
+      <span class="nc-oath-label">The member's oath</span>
+      <p class="nc-oath-text" id="nc-oath-text"></p>
+    </div>
+  </div>
+
+  <div class="nc-manifesto">
+    <span class="nc-manifesto-label">The Nope Club manifesto</span>
+    <div class="nc-manifesto-cols">
+      <div class="nc-col-header">The principle</div>
+      <div class="nc-col-header right">The benefit</div>
+      <div class="nc-cell"><span class="nc-cell-marker">01</span><strong>You did not ask for this.</strong>The cold outreach, the fellowship invitation, the &ldquo;your profile stood out&rdquo; message written by a mail merge. None of it was requested. Your contact information is yours to give, not theirs to require.</div>
+      <div class="nc-cell benefit"><span class="nc-cell-marker">A.</span><span class="nc-benefit-lead">Get the information anyway.</span>Sometimes the content behind the gate is genuinely useful. Your nopeclub.com address gets you past the wall and into the brochure without surrendering your real inbox to a six-week nurture sequence.</div>
+      <div class="nc-cell"><span class="nc-cell-marker">02</span><strong>Your attention has value.</strong>Requiring a real email address to access information you did not ask for is a transaction you did not agree to. Consumer protection does not stop at the inbox. You have the right to browse without being hunted.</div>
+      <div class="nc-cell benefit"><span class="nc-cell-marker">B.</span><span class="nc-benefit-lead">Send a clear message.</span>A nopeclub.com address in their CRM is not ambiguous. The campaign manager sees it, understands it, and moves on. No reply needed. No awkward unsubscribe. The boundary is set the moment you hit submit.</div>
+      <div class="nc-cell"><span class="nc-cell-marker">03</span><strong>The form does not deserve your data.</strong>Every address harvested without real consent feeds a system built on the assumption that your privacy is negotiable. Opting out is not rude. It is the responsible thing to do. Think of it as digital self-defense.</div>
+      <div class="nc-cell benefit"><span class="nc-cell-marker">C.</span><span class="nc-benefit-lead">Protect the commons.</span>Every nopeclub.com address in a campaign pipeline corrupts the open rates, click scores, and engagement data that fuel the next round of targeting. You are not just protecting yourself. You are protecting everyone downstream who looks like you.</div>
+      <div class="nc-cell last"><span class="nc-cell-marker">04</span><strong>Membership is a disposition, not a subscription.</strong>There is no newsletter. There is no onboarding sequence. There is only the quiet dignity of a person who decided their inbox is not a public resource.</div>
+      <div class="nc-cell benefit last"><span class="nc-cell-marker">D.</span><span class="nc-benefit-lead">Keep your real inbox for real things.</span>The drip campaign running 14 touches over six weeks now runs into a void. Your actual inbox stays reserved for people who earned it: colleagues, clients, friends, and the occasional thing you actually signed up for.</div>
+    </div>
+  </div>
+
+  <div class="nc-power-block">
+    <span class="nc-power-label">With great power</span>
+    <p class="nc-power-quote">&ldquo;With a great nopeclub.com address comes great responsibility.&rdquo;</p>
+    <div class="nc-duties">
+      <div class="nc-duty"><i class="ti ti-shield nc-duty-icon" aria-hidden="true"></i><div><strong>Use it only in service of others.</strong><p>Your nopeclub.com address is not a toy. It is a tool of consumer protection. Deploy it when the form is extractive, the gate is manufactured, or the outreach was never invited. Do not use it to dodge things that actually matter.</p></div></div>
+      <div class="nc-duty"><i class="ti ti-users nc-duty-icon" aria-hidden="true"></i><div><strong>Share the address, spread the protection.</strong><p>Every new nopeclub.com member is another data point that means nothing to a campaign manager. The more addresses in the wild, the weaker the signal. Recruit your people. The commons defends itself through numbers.</p></div></div>
+      <div class="nc-duty"><i class="ti ti-eye-off nc-duty-icon" aria-hidden="true"></i><div><strong>Never weaponize it against real people.</strong><p>The nopeclub.com address is for forms, funnels, and machines. It is not for ghosting a colleague, dodging a conversation, or disappearing from something you actually agreed to. With great nopeclub.com power comes the obligation to remain a decent human being.</p></div></div>
+      <div class="nc-duty"><i class="ti ti-arrows-right-left nc-duty-icon" aria-hidden="true"></i><div><strong>Keep one real address in the world.</strong><p>The whole point is that your actual inbox stays sacred. If you route everything through nopeclub.com, you have not protected yourself. You have just moved the problem. One real address. Guard it accordingly.</p></div></div>
+      <div class="nc-duty"><i class="ti ti-heart nc-duty-icon" aria-hidden="true"></i><div><strong>Remember why this exists.</strong><p>Not to be clever. Not to confound marketers for sport. But because attention is finite, privacy matters, and the person running that campaign deserves accurate data about who is actually interested. With a great nopeclub.com address comes the responsibility to mean it.</p></div></div>
+    </div>
+  </div>
+
+  <div class="nc-members">
+    <span class="nc-members-label">Distinguished members</span>
+    <div class="nc-stack">
+      <div class="nc-card"><span class="nc-card-name">nothanks@nopeclub.com</span><span class="nc-card-reason">General purpose. The workhorse.</span></div>
+      <div class="nc-card"><span class="nc-card-name">noreply@nopeclub.com</span><span class="nc-card-reason">For when the irony should be visible.</span></div>
+      <div class="nc-card"><span class="nc-card-name">notaprospect@nopeclub.com</span><span class="nc-card-reason">Sales funnel deflection, specifically.</span></div>
+      <div class="nc-card"><span class="nc-card-name">goodluck@nopeclub.com</span><span class="nc-card-reason">For the especially optimistic sender.</span></div>
+      <div class="nc-card"><span class="nc-card-name">notabuyer@nopeclub.com</span><span class="nc-card-reason">When the pitch was never requested.</span></div>
+      <div class="nc-card"><span class="nc-card-name">withgreatpower@nopeclub.com</span><span class="nc-card-reason">For the philosophically committed member.</span></div>
+    </div>
+  </div>
+
+  <div class="nc-footer">
+    <p class="nc-footer-text">
+      nopeclub.com is a registered domain.<br>
+      <span class="nc-footer-mono">nothanks@nopeclub.com is not watching its inbox.</span><br>
+      <span class="nc-footer-creed">With a great nopeclub.com address comes great responsibility.</span><br>
+      <a href="/fine-print.html">The Fine Print</a>
+    </p>
+  </div>
+
+</div>
+<script>
+  const input = document.getElementById('nc-name-input');
+  const preview = document.getElementById('nc-preview');
+  const oathBox = document.getElementById('nc-oath');
+  const oathText = document.getElementById('nc-oath-text');
+  input.addEventListener('input', function() {
+    const val = this.value.trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
+    if (val) {
+      preview.textContent = val + '@nopeclub.com';
+      preview.classList.add('has-value');
+      oathBox.style.display = 'block';
+      oathText.textContent = 'I, ' + val + ', accept the nopeclub.com address ' + val + '@nopeclub.com and with it the responsibility to use it wisely, share it freely, and never aim it at a real person who deserves a real answer.';
+    } else {
+      preview.textContent = 'your address will appear here';
+      preview.classList.remove('has-value');
+      oathBox.style.display = 'none';
+    }
+  });
+  function handleClaim() {
+    const val = input.value.trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
+    if (!val) return;
+    window.location.href = 'mailto:join@nopeclub.com?subject=Claim: ' + val + '@nopeclub.com&body=I would like to claim ' + val + '@nopeclub.com';
+  }
+</script>
+</body>
+</html>
